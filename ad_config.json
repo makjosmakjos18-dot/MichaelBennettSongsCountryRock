@@ -6,29 +6,29 @@
 
     "banner": {
       "enabled": true,
-      "unitId": "ca-app-pub-6179556445410335/4481242428"
+      "unitId": "ca-app-pub-2698191415665770/8348894039"
     },
 
     "interstitial": {
       "enabled": true,
-      "unitId": "ca-app-pub-6179556445410335/5076138798",
+      "unitId": "ca-app-pub-2698191415665770/9045851850",
       "interval": 2,
       "minimumSeconds": 40
     },
 
     "native": {
       "enabled": true,
-      "unitId": "ca-app-pub-6179556445410335/8779314157"
+      "unitId": "ca-app-pub-2698191415665770/7732770181"
     },
 
     "rewarded": {
       "enabled": true,
-      "unitId": "ca-app-pub-6179556445410335/9945322097"
+      "unitId": "ca-app-pub-2698191415665770/3793525172"
     },
 
     "appOpen": {
       "enabled": true,
-      "unitId": "ca-app-pub-6179556445410335/6799304066"
+      "unitId": "ca-app-pub-2698191415665770/4409649023"
     },
 
     "testDevices": [
